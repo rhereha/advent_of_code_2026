@@ -1,0 +1,35 @@
+use std::{env, fs};
+
+macro_rules! debug {
+    ($($arg:tt)*) => {
+	#[cfg(debug_assertions)]
+	eprintln!($($arg)*);
+    };
+}
+
+fn part1(input: &str) -> i64 {
+    0
+}
+
+fn part2(input: &str) -> i64 {
+    0
+}
+
+fn main() {
+    let path = env::args().nth(1).unwrap_or_else(|| "input.txt".into());
+    let input = fs::read_to_string(&path).expect("no input file");
+    println!("Part 1: {}", part1(&input));
+    println!("Part 2: {}", part2(&input));
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    const EXAMPLE: &str = include_str!("../example.txt");
+
+    #[test]
+    fn p1() { assert_eq!(part1(EXAMPLE), 0 /*anwer*/); }
+    
+    #[test]
+    fn p2() { assert_eq!(part2(EXAMPLE), 0 /*anwer*/); }
+}
