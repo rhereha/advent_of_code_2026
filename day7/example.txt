@@ -1,0 +1,10 @@
+F is between C and E
+X is +1,+1 from F
+SHOVEL is between C and A
+M is between C and D
+A is at 2,4
+D is +4,+2 from E
+B is +6,-2 from A
+SHOVEL is -2,+1 from B
+M is between A and B
+B is +3,-1 from M
